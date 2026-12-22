@@ -1,4 +1,6 @@
 $ErrorActionPreference='Stop'
+node "$PSScriptRoot\fast75.mjs"
+if($LASTEXITCODE -ne 0){throw 'Compact observation tests failed'}
 node "$PSScriptRoot\computer74.mjs"
 if($LASTEXITCODE -ne 0){throw 'Computer Use simulation failed'}
 python -B -X utf8 "$PSScriptRoot\routes74.py"

@@ -18,7 +18,7 @@
     "shortDescription": "Chrome·Windows 앱 조작과 결과 확인, 진료 보조·사진 검산"
   },
   "name": "skydive",
-  "version": "7.4.0",
+  "version": "7.5.0",
   "description": "Codex에서 Chrome과 Windows 앱을 조작하고 단계별로 결과를 확인합니다. 진료 기록 초안, 휴대폰 자료 수신과 엑셀 검산도 지원합니다.",
   "author": {
     "name": "Skydive for Codex contributors"

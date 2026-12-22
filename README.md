@@ -1,8 +1,12 @@
 # Skydive Plugin for Codex
 
-Windows x64 · 7.4.0 · 한국어 명령을 받는 공개용 Codex 플러그인
+Windows x64 · 7.5.0 · 한국어 명령을 받는 공개용 Codex 플러그인
 
 웹과 일반 Windows 앱은 Codex 호스트의 Computer Use를 사용합니다. Chrome 연결과 Windows 제어 권한은 PC마다 확인하세요. 독립 실행 파일은 제한된 7.3.0 CLI 기능을 유지합니다. 공식 OpenAI Skydive 앱, 별도 모델 API, Antigravity 서버가 필요하지 않습니다. Codex 대화에는 계정 사용량이 적용됩니다.
+
+## 7.5 변경점
+
+단순한 조작에서는 사용 가능한 경우 GPT-5.6 Luna와 Low를 권장합니다. 모델과 추론 강도는 사용자가 선택합니다. 긴 목록에서 필요한 항목만 추리고 같은 관찰을 다시 필터링할 수 있습니다. 화면이 바뀌면 새로 관찰합니다. 실제 모델 속도와 요금은 사용 환경에 따라 달라집니다.
 
 ## 다른 PC에서 시작하기
 
@@ -18,7 +22,7 @@ $kit = '.\plugins\skydive\skills\skydive'
 '계산기에서 707 눌러줘' | & "$kit\windows\local.ps1" demo -Fast
 ```
 
-처음 한 번 로컬에 빌드하고 이후 검증한 빌드를 재사용합니다. 설치 폴더는 %LOCALAPPDATA%\SkydiveCodex입니다. 독립 EXE는 서명되지 않았으며 Python 없이 check, test, plan, demo와 제한된 run을 지원합니다. 이 EXE만으로 Codex 플러그인이 설치되지는 않습니다. 7.4.0 릴리스에는 플러그인 ZIP과 체크섬이 있습니다. 로컬 마켓플레이스로 설치하려면 저장소 전체 소스 묶음을 사용하세요.
+처음 한 번 로컬에 빌드하고 이후 검증한 빌드를 재사용합니다. 설치 폴더는 %LOCALAPPDATA%\SkydiveCodex입니다. 독립 EXE는 서명되지 않았으며 Python 없이 check, test, plan, demo와 제한된 run을 지원합니다. 이 EXE만으로 Codex 플러그인이 설치되지는 않습니다. 7.5.0 릴리스에는 플러그인 ZIP과 체크섬이 있습니다. 로컬 마켓플레이스로 설치하려면 저장소 전체 소스 묶음을 사용하세요.
 
 ## Codex 사용 예시
 

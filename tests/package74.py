@@ -10,7 +10,7 @@ out.mkdir(exist_ok=True,parents=True)
 paths=sorted(subprocess.check_output(['git','-C',str(root),'ls-files','-z']).decode().strip('\0').split('\0'))
 manifest=json.loads((root/'plugin.json').read_bytes())
 overlay=json.loads((root/'.codex-plugin/plugin.json').read_bytes())
-assert manifest['version']==overlay['version']=='7.4.0'
+assert manifest['version']==overlay['version']=='7.5.0'
 assert manifest['name']==overlay['name']=='skydive'
 ui=manifest['extensions']['com.openai']['interface']
 assert ui==overlay['interface']
@@ -23,7 +23,7 @@ assert yaml.safe_load(skill.split('---',2)[1])['name']=='skydive'
 for doc in [kit/'SKILL.md',kit/'references/clinical74.md',kit/'references/computer74.md']:
     for link in re.findall(r'\]\(([^)]+)\)',doc.read_text(encoding='utf-8')):
         assert (doc.parent/link).is_file(),link
-target=out/'Skydive-7.4.0.zip'
+target=out/'Skydive-7.5.0.zip'
 with zipfile.ZipFile(target,'w') as z:
     for p in paths:
         f=root/p
