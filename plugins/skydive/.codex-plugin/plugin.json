@@ -1,0 +1,28 @@
+{
+  "interface": {
+    "brandColor": "#5046E5",
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/pilot.svg",
+    "defaultPrompt": [
+      "스카이다이브 명령서, 이 사진 두 장의 수량과 단가를 엑셀로 정리하고 행별 금액과 사진별 합계까지 검산해 줘.",
+      "스카이다이브, 휴대폰 화면을 공유할게. 어디를 누르면 될지 한 단계씩 알려 줘.",
+      "방금 보여 준 사진 두 장에서 바뀐 금액만 비교해 줘."
+    ],
+    "developerName": "Skydive for Codex contributors",
+    "displayName": "Skydive",
+    "logo": "./assets/pilot.svg",
+    "longDescription": "호스트 Computer Use로 브라우저와 Windows 앱을 열고 검색, 클릭, 입력, 스크롤, 드래그 결과를 확인합니다. 사용 가능한 도구와 권한에 따라 지원 범위가 달라집니다. 진료 보조는 의료진 지시와 단계별 확인을 따릅니다. Windows 로컬 CLI의 제한된 동작, 휴대폰 자료 수신, 사진별 수량·단가 대조와 엑셀 검산, 음성 뷰어, LUCA 근거 확인과 H-100 작업 복구도 지원합니다.",
+    "shortDescription": "Chrome·Windows 앱 조작과 결과 확인, 진료 보조·사진 검산"
+  },
+  "name": "skydive",
+  "version": "7.4.0",
+  "description": "Codex에서 Chrome과 Windows 앱을 조작하고 단계별로 결과를 확인합니다. 진료 기록 초안, 휴대폰 자료 수신과 엑셀 검산도 지원합니다.",
+  "author": {
+    "name": "Skydive for Codex contributors"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1024" height="1024">
+ <defs>
+  <linearGradient id="surface" x1=".15" y1="0" x2=".82" y2="1">
+   <stop stop-color="#968AFF"/><stop offset=".24" stop-color="#6858FF"/><stop offset=".56" stop-color="#5042E5"/><stop offset=".88" stop-color="#242490"/><stop offset="1" stop-color="#151966"/>
+  </linearGradient>
+  <radialGradient id="sky" cx=".95" cy=".08" r=".78"><stop stop-color="#39CCFF"/><stop offset=".54" stop-color="#3688FF" stop-opacity=".48"/><stop offset="1" stop-color="#3277FB" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow" cx="0" cy=".74" r=".76"><stop stop-color="#AC5DFF"/><stop offset="1" stop-color="#6124FF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rim" x2=".18" y2="1"><stop stop-color="#F3F8FF" stop-opacity=".93"/><stop offset=".6" stop-color="#A7C9FF" stop-opacity=".22"/><stop offset="1" stop-color="#9A99FF" stop-opacity=".66"/></linearGradient>
+  <linearGradient id="paper" x1=".8" x2=".34" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".60" stop-color="#F3FCFF"/><stop offset="1" stop-color="#B4E7FF"/></linearGradient>
+  <linearGradient id="fold" x1=".6" y1="0" x2=".2" y2="1"><stop stop-color="#DFF7FF"/><stop offset=".45" stop-color="#C1E8FF"/><stop offset="1" stop-color="#8CAFFF"/></linearGradient>
+  <linearGradient id="tail" x1=".03" y1=".88" x2=".92" y2=".15"><stop stop-color="#66BAFF"/><stop offset=".55" stop-color="#91FAFF"/><stop offset="1" stop-color="#52DDFF"/></linearGradient>
+  <filter id="shadow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="6"/></filter>
+  <path id="base" d="M128 5 C179 5 208 5 229 26 S251 77 251 128 S251 209 230 230 S179 251 128 251 S47 251 26 230 S5 179 5 128 S5 47 26 26 S77 5 128 5Z"/>
+  <path id="wing" d="M120 44 Q128 33 136 44 L213 157 Q218 166 209 169 Q206 170 200 167 L128 135 L56 167 Q45 172 42 164 Q41 160 44 156Z"/>
+  <path id="tailshape" d="M65 203 L112 160 Q128 146 144 160 L191 203 Q195 209 188 211 L134 188 Q128 185 122 188 L68 211 Q61 210 65 203Z"/>
+ </defs>
+ <use href="#base" fill="url(#surface)"/><use href="#base" fill="url(#glow)"/><use href="#base" fill="url(#sky)"/>
+ <use href="#base" fill="none" stroke="url(#rim)" stroke-width="3"/>
+ <g transform="translate(25.6 -8) scale(.8)">
+ <g fill="#14096B" opacity=".46" filter="url(#shadow)" transform="translate(0 8)"><use href="#wing"/><use href="#tailshape"/></g>
+ <use href="#tailshape" fill="url(#tail)"/>
+ <path d="M128 154 Q136 153 144 160 L191 203 Q195 209 188 211 L134 188 L128 186Z" fill="#C5FDFF" opacity=".52"/>
+ <use href="#wing" fill="url(#paper)"/>
+ <path d="M128 38.5 Q132 38.5 136 44 L213 157 Q218 166 209 169 Q206 170 200 167 L128 135Z" fill="url(#fold)"/>
+ <path d="M128 38.5 L128 110 L43 166 Q40 161 44 156 L120 44 Q124 38.5 128 38.5" fill="white"/>
+ <path d="M128 110 L213.8 166 Q210 172 200 167 L128 135Z" fill="#EBFAFF" opacity=".70"/>
+ <path d="M128 41V112" stroke="white" stroke-width="2" opacity=".62"/><path d="M192 47 Q194 59 205 61 Q194 63 192 75 Q190 63 179 61 Q190 59 192 47Z" fill="#E8FCFF"/>
+ </g>
+ <g fill="none" stroke="#fcffff" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="square" transform="translate(0 -2)">
+ <path d="M46 188 Q44 184 37 184 C25 184 24 196 36 198 L40 199 C53 201 50 214 38 214 Q30 214 26 209"/>
+ <path d="M60 185 V213 M78 185 L60 205 M69 197 L81 213"/>
+ <path d="M92 185 L102 200 L113 185 M102 200 V213"/>
+ <path d="M125 185 H133 C152 185 152 213 133 213 H125 Z"/>
+ <path d="M159 185 V213 M171 185 L182 213 L193 185"/>
+ <path d="M226 185 H206 V213 H227 M206 199 H223"/>
+ </g></svg>

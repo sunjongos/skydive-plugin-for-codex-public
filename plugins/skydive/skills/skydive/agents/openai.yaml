@@ -1,0 +1,6 @@
+interface:
+  display_name: Skydive
+  short_description: Chrome·Windows 앱 조작과 결과 확인, 진료 보조·사진 검산
+  default_prompt: 스카이다이브 명령서, 이 사진 두 장의 수량과 단가를 엑셀로 정리하고 행별 금액과 사진별 합계까지 검산해 줘.
+policy:
+  allow_implicit_invocation: true
